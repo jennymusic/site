@@ -267,11 +267,11 @@
 
   /* ---------- router ---------- */
   var PAGES = [
-    { id: "home", label: "home", title: "Jenny Choi — Composer & Game Audio", view: viewHome },
-    { id: "music", label: "music", title: "Music — Jenny Choi", view: viewMusic },
-    { id: "tutorial", label: "tutorial", title: "Tutorial — Jenny Choi", view: viewTutorial },
-    { id: "about", label: "about", title: "About — Jenny Choi", view: viewAbout },
-    { id: "guestbook", label: "guestbook", title: "Guestbook — Jenny Choi", view: viewGuestbook }
+    { id: "home", label: "home", title: "Jenny | Game Composer", view: viewHome },
+    { id: "music", label: "music", title: "Music | Jenny", view: viewMusic },
+    { id: "tutorial", label: "tutorial", title: "Tutorial | Jenny", view: viewTutorial },
+    { id: "about", label: "about", title: "About | Jenny", view: viewAbout },
+    { id: "guestbook", label: "guestbook", title: "Guestbook | Jenny", view: viewGuestbook }
   ];
   var view = $("#view"), first = true;
 
