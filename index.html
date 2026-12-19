@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Jenny Choi — Composer &amp; Game Audio</title>
+  <meta name="description" content="Jenny Choi is a composer and sound designer making game music, adaptive audio, and other sonic things.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jenny Choi — Composer &amp; Game Audio">
+  <meta property="og:description" content="Game music, adaptive audio, and other sonic things.">
+  <meta property="og:image" content="img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#a3c0ea">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <div class="site">
+    <!-- Slim banner. The name fades in when you hover it (always visible on touch screens). -->
+    <header class="banner" id="banner">
+      <img src="img/banner.png" width="2200" height="260" alt="">
+      <h1 class="banner-title">Jenny</h1>
+      <p class="banner-sub">composer · sound designer · game audio</p>
+    </header>
+
+    <nav class="nav" aria-label="Main">
+      <ul id="nav"></ul>
+    </nav>
+
+    <main class="window">
+      <aside class="side" aria-label="Photos and links">
+        <div class="slider" id="slider"></div>
+        <div class="sidebox" id="sidebox"></div>
+      </aside>
+      <section class="main">
+        <div class="panel" id="view" tabindex="-1"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p id="disclaimer"></p>
+      <p>© 2026 Jenny Choi</p>
+    </footer>
+  </div>
+
+  <dialog id="video" class="video-modal" aria-label="Video player">
+    <button class="x" type="button" aria-label="Close video">×</button>
+    <div class="video-wrap">
+      <iframe id="video-frame" title="YouTube video player"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="video-blocked">
+      <p>This page can't play embedded videos here.</p>
+      <a class="btn" id="video-link2" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </div>
+    <p class="video-alt"><a id="video-link" href="#" target="_blank" rel="noopener">Open on YouTube ↗</a></p>
+  </dialog>
+
+  <noscript>
+    <p style="padding:24px;font-family:sans-serif">This site needs JavaScript to show its music and videos. Jenny Choi — composer and sound designer.</p>
+  </noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
