@@ -181,7 +181,7 @@
       });
     return [
       h("p", { class: "who" },
-        h("img", { class: "who-photo", src: D.about.photo, alt: "", width: "72", height: "72" }),
+        h("img", { class: "who-photo", src: D.about.homePhoto || D.about.photo, alt: "", width: "144", height: "144" }),
         h("span", { text: D.fullName })),
       h("p", { class: "lead", text: D.bio }),
       h("div", { class: "btn-row" },
@@ -247,7 +247,7 @@
     return [
       h("p", { class: "kicker", text: "about." }),
       h("div", { class: "about" },
-        h("img", { class: "about-photo", src: a.photo, alt: a.photoAlt, width: "520", height: "520" }),
+        h("img", { class: "about-photo", src: a.photo, alt: a.photoAlt, width: "640", height: "722" }),
         h("div", {},
           h("h2", { text: a.intro }),
           h("p", { text: D.bio }),
