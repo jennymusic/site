@@ -244,7 +244,7 @@
 
   /* about page picture: a looping silent video when a.video is set, otherwise the photo */
   function aboutMedia(a) {
-    var img = h("img", { class: "about-photo", src: a.photo, alt: a.photoAlt, width: "640", height: "722" });
+    var img = h("img", { class: "about-photo", src: a.photo, alt: a.photoAlt, width: "640", height: "682" });
     if (!a.video) return img;
     var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (still) return img;
@@ -253,7 +253,7 @@
     v.poster = a.photo;
     v.muted = true; v.defaultMuted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
     v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("aria-label", a.photoAlt || "");
-    v.width = 640; v.height = 722; v.preload = "auto";
+    v.width = 640; v.height = 682; v.preload = "auto";
     v.src = a.video;
     v.addEventListener("error", function () { if (v.parentNode) v.parentNode.replaceChild(img, v); });
     var p = v.play && v.play(); if (p && p.catch) p.catch(function () {});

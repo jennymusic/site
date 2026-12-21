@@ -127,7 +127,6 @@ window.JENNY = {
   /* ---------- about page ---------- */
   about: {
     photo: "img/about-photo.jpg",        /* about page: shown in its original proportions */
-    video: "video/about.mp4",            /* about page: looping silent video (delete this line to show the photo only) */
     homePhoto: "img/home-photo.jpg",     /* home page: small round photo */
     photoAlt: "Jenny in profile against a dark wall",
     intro: "Hi, I'm Jenny Choi.",
