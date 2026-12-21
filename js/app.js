@@ -181,8 +181,8 @@
       });
     return [
       h("p", { class: "who" },
-        h("img", { class: "who-photo", src: D.about.photo, alt: "", width: "36", height: "36" }),
-        h("span", { text: D.fullName + " — composer & sound designer" })),
+        h("img", { class: "who-photo", src: D.about.photo, alt: "", width: "72", height: "72" }),
+        h("span", { text: D.fullName })),
       h("p", { class: "lead", text: D.bio }),
       h("div", { class: "btn-row" },
         h("a", { class: "btn", href: "#music", text: "Listen" }),
@@ -217,7 +217,7 @@
   }
 
   function viewTutorial(sub) {
-    var groups = [["daw", "DAW"], ["middleware", "Middleware"]].filter(function (g) {
+    var groups = [["middleware", "Middleware"]].filter(function (g) {
       return D.tutorials.some(function (t) { return t.group === g[0]; });
     });
     if (!groups.length) return [h("p", { class: "kicker", text: "tutorial." }), h("p", { text: "Tutorials are coming soon." })];
@@ -252,15 +252,8 @@
           h("p", { text: D.bio }),
           h("p", { class: "label", text: "What I do" }),
           h("ul", { class: "list" }, a.does.map(function (x) { return h("li", { text: x }); })),
-          a.education && h("p", { class: "label", text: "Education" }),
-          a.education && h("p", { text: a.education }),
-          h("p", { class: "label", text: "Contact" }),
-          contactLinks()
-          )
-      ),
-      a.reels && a.reels.length && h("hr", { class: "rule" }),
-      a.reels && a.reels.length && h("p", { class: "label", text: "Piano" }),
-      a.reels && a.reels.length && h("div", { class: "reels" }, a.reels.map(function (r, i) {
+          a.reels && a.reels.length && h("p", { class: "label", text: "Piano" }),
+          a.reels && a.reels.length && h("div", { class: "reels" }, a.reels.map(function (r, i) {
         var thumb = h("span", { class: "reel-thumb" });
         if (r.cover) {
           var im = h("img", { src: r.cover, alt: "", loading: "lazy" });
@@ -271,7 +264,13 @@
         return h("a", { class: "reel", href: r.url, target: "_blank", rel: "noopener", "aria-label": r.title + " on Instagram" },
           thumb,
           h("span", { class: "reel-go", text: "Instagram ↗" }));
-      }))
+      })),
+          a.education && h("p", { class: "label", text: "Education" }),
+          a.education && h("p", { text: a.education }),
+          h("p", { class: "label", text: "Contact" }),
+          contactLinks()
+          )
+      )
     ];
   }
 
