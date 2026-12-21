@@ -217,7 +217,7 @@
   }
 
   function viewTutorial(sub) {
-    var groups = [["middleware", "Middleware"]].filter(function (g) {
+    var groups = [["daw", "DAW"], ["middleware", "Middleware"]].filter(function (g) {
       return D.tutorials.some(function (t) { return t.group === g[0]; });
     });
     if (!groups.length) return [h("p", { class: "kicker", text: "tutorial." }), h("p", { text: "Tutorials are coming soon." })];
@@ -238,7 +238,8 @@
           h("p", { class: "desc", text: tu.desc }),
           track && track.video && h("button", { class: "btn", type: "button", onclick: function () { openVideo(track); }, text: "Watch tutorial" })));
     });
-    return [h("p", { class: "kicker", text: "tutorial." }), tabs, items];
+    /* with only one group there is nothing to switch, so the tab bar is hidden */
+    return [h("p", { class: "kicker", text: "tutorial." }), groups.length > 1 && tabs, items];
   }
 
   function viewAbout() {
