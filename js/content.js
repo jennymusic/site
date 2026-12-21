@@ -40,7 +40,7 @@ window.JENNY = {
      category: "game" (Game Music) or "prod" (Productions)
      kind:     "Original" or "Redesign"  (Redesign = new music for an existing game)
      video:    { id: "YouTubeID", vertical: true }   (vertical is for Shorts)
-     featured: true  -> shown on the home page                                  */
+     featured: 1, 2, 3 -> shown on the home page, in that order                                 */
   tracks: [
     {
       id: "racing",
@@ -49,7 +49,7 @@ window.JENNY = {
       roles: "Composer · Mix · Unity implementation",
       desc: "An adaptive music system for a racing game, composed and implemented in Unity with vertical layering and Audio Mixer snapshots.",
       audio: "audio/racing.mp3", cover: "img/cover-racing.png", duration: "1:13",
-      video: { id: "rEAJFWlxkjQ" }, featured: true
+      video: { id: "rEAJFWlxkjQ" }, featured: 2
     },
     {
       id: "above-the-clouds",
@@ -59,7 +59,7 @@ window.JENNY = {
       source: "Kirby and the Forgotten Land: Main Stage",
       desc: "A new main stage theme for Kirby and the Forgotten Land.",
       audio: "audio/above-the-clouds.mp3", cover: "img/cover-above-the-clouds.png", duration: "2:59",
-      video: { id: "3VC6_mIz_7s" }, featured: true
+      video: { id: "3VC6_mIz_7s" }, featured: 3
     },
     {
       id: "thunderbolt",
@@ -89,7 +89,7 @@ window.JENNY = {
       source: "Kirby and the Forgotten Land: Abandoned Beach",
       desc: "Music and sound redesign for the Abandoned Beach stage. The video also walks through the DAW session.",
       audio: "audio/abandoned-beach.mp3", cover: "img/cover-abandoned-beach.png", duration: "2:12",
-      video: { id: "-QSvWU36xq4" }, featured: true
+      video: { id: "-QSvWU36xq4" }, featured: 1
     },
     {
       id: "fish",
@@ -135,7 +135,13 @@ window.JENNY = {
       "Sound design and sound effects",
       "Music production"
     ],
-    education: "Berklee College of Music. Major in Game Scoring and Performance."
+    education: "Berklee College of Music. Major in Game Scoring and Performance.",
+    /* piano reels: opens on Instagram. cover = a vertical image in img/ (e.g. "img/reel-1.jpg"). */
+    reels: [
+      { title: "Piano reel 01", url: "https://www.instagram.com/yuieono/reel/DMRutscM7kN/", cover: "img/reel-1.jpg" },
+      { title: "Piano reel 02", url: "https://www.instagram.com/yuieono/reel/DOxWrmKjZfH/", cover: "img/reel-2.jpg" },
+      { title: "Piano reel 03", url: "https://www.instagram.com/yuieono/reel/DPiLEcNjHX8/", cover: "img/reel-3.jpg" }
+    ]
   },
 
   /* ---------- footer ---------- */

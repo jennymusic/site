@@ -175,9 +175,14 @@
   }
 
   function viewHome() {
-    var feat = D.tracks.filter(function (t) { return t.featured; });
+    var feat = D.tracks.filter(function (t) { return t.featured; })
+      .sort(function (a, b) {
+        return (typeof a.featured === "number" ? a.featured : 99) - (typeof b.featured === "number" ? b.featured : 99);
+      });
     return [
-      h("p", { class: "who", text: D.fullName + " — composer & sound designer" }),
+      h("p", { class: "who" },
+        h("img", { class: "who-photo", src: D.about.photo, alt: "", width: "36", height: "36" }),
+        h("span", { text: D.fullName + " — composer & sound designer" })),
       h("p", { class: "lead", text: D.bio }),
       h("div", { class: "btn-row" },
         h("a", { class: "btn", href: "#music", text: "Listen" }),
@@ -252,7 +257,21 @@
           h("p", { class: "label", text: "Contact" }),
           contactLinks()
           )
-      )
+      ),
+      a.reels && a.reels.length && h("hr", { class: "rule" }),
+      a.reels && a.reels.length && h("p", { class: "label", text: "Piano" }),
+      a.reels && a.reels.length && h("div", { class: "reels" }, a.reels.map(function (r, i) {
+        var thumb = h("span", { class: "reel-thumb" });
+        if (r.cover) {
+          var im = h("img", { src: r.cover, alt: "", loading: "lazy" });
+          im.onerror = function () { im.remove(); };
+          thumb.appendChild(im);
+        }
+        thumb.appendChild(h("span", { class: "reel-play", text: "▶" }));
+        return h("a", { class: "reel", href: r.url, target: "_blank", rel: "noopener", "aria-label": r.title + " on Instagram" },
+          thumb,
+          h("span", { class: "reel-go", text: "Instagram ↗" }));
+      }))
     ];
   }
 
